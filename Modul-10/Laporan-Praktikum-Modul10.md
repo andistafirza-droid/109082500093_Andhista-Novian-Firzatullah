@@ -747,7 +747,7 @@ int main() {
 ```
 
 ### Output Unguided 1 :
-![Screenshot Output Unguided 1](https://github.com/arvinihsnn/Praktikum-Struktur-Data-10/blob/main/Output-Unguided/Output-Unguided-1.png)
+![Screenshot Output Unguided 1](https://github.com/andistafirza-droid/109082500093_Andhista-Novian-Firzatullah/blob/main/Modul-10/Hasil%20Output/Hasil-Output-1.png)
 
 Program pada soal pertama membangun BST menggunakan linked list dengan
 memisahkan deklarasi, implementasi fungsi, dan program pengujian ke
@@ -910,7 +910,7 @@ int main() {
 ```
 
 ### Output Unguided 2 :
-![Screenshot Output Unguided 2](https://github.com/arvinihsnn/Praktikum-Struktur-Data-10/blob/main/Output-Unguided/Output-Unguided-2.png)
+![Screenshot Output Unguided 2](https://github.com/andistafirza-droid/109082500093_Andhista-Novian-Firzatullah/blob/main/Modul-10/Hasil%20Output/Hasil-Output-2.png)
 
 Pada soal kedua, ADT BST dilengkapi fungsi tambahan untuk memperoleh
 beberapa informasi dari tree. hitungJumlahNode menghitung node pada
@@ -1104,7 +1104,7 @@ int main() {
 }
 ```
 ### Output Unguided 3 :
-![Screenshot Output Unguided 3](https://github.com/arvinihsnn/Praktikum-Struktur-Data-10/blob/main/Output-Unguided/Output-Unguided-3.png)
+![Screenshot Output Unguided 3](https://github.com/andistafirza-droid/109082500093_Andhista-Novian-Firzatullah/blob/main/Modul-10/Hasil%20Output/Hasil-Output-3.png)
 
 Pada soal ketiga, program menambahkan dua fungsi untuk menampilkan isi
 tree dengan urutan kunjungan yang berbeda. Struktur tree dibentuk dengan
