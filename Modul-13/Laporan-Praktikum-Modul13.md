@@ -1450,7 +1450,7 @@ int main() {
 
 
 ### Output Unguided 1 :
-![Screenshot Output Unguided 1](https://github.com/andistafirza-droid/109082500093_Andhista-Novian-Firzatullah/blob/main/Modul-10/Hasil%20Output/Hasil-Output-1.png)
+![Screenshot Output Unguided 1](https://github.com/andistafirza-droid/109082500093_Andhista-Novian-Firzatullah/blob/main/Modul-13/Hasil%20Output/Output-Unguided-1.png)
 
 PProgram ini merupakan implementasi struktur data Multi Linked List (MLL) menggunakan bahasa C++ yang terdiri dari tiga file, yaitu mll.h, mll.cpp, dan main.cpp. File mll.h berisi deklarasi struktur data, tipe pointer, serta fungsi-fungsi yang diperlukan, sedangkan mll.cpp berisi implementasi fungsi untuk mengelola list induk dan list anak. Struktur parent digunakan untuk menyimpan data utama, sementara child berfungsi sebagai tempat menyimpan data yang terhubung dengan parent tertentu. Program ini memiliki beberapa operasi, seperti inisialisasi list, alokasi dan dealokasi memori, penyisipan data menggunakan insertFirst, insertLast, dan insertAfter, serta penghapusan data menggunakan delFirst, delLast, delAfter, dan delp. Selain itu, terdapat fungsi pencarian menggunakan findElm, pengecekan keberadaan node melalui fFindElm, pencarian elemen sebelumnya dengan findBefore, serta fungsi untuk menampilkan dan menghitung jumlah elemen pada list induk maupun anak. Pada file main.cpp, seluruh fungsi tersebut diuji menggunakan data berupa angka untuk menunjukkan proses penambahan, pencarian, penghapusan, dan penghitungan jumlah node. Program juga menyediakan fungsi delAll untuk menghapus seluruh data induk beserta anak-anaknya sehingga list kembali dalam keadaan kosong.
 
@@ -1718,7 +1718,7 @@ int main() {
 
 
 ### Output Unguided 2 :
-![Screenshot Output Unguided 2](https://github.com/andistafirza-droid/109082500093_Andhista-Novian-Firzatullah/blob/main/Modul-10/Hasil%20Output/Hasil-Output-2.png)
+![Screenshot Output Unguided 2](https://github.com/andistafirza-droid/109082500093_Andhista-Novian-Firzatullah/blob/main/Modul-13/Hasil%20Output/Output-Unguided-2.png)
 
 Program ini merupakan implementasi Circular Single Linked List menggunakan bahasa C++. Program digunakan untuk menyimpan dan mengelola data mahasiswa yang terdiri dari nama, NIM, jenis kelamin, dan IPK. Struktur circular linked list membuat setiap elemen saling terhubung melalui pointer next, sehingga elemen terakhir akan menunjuk kembali ke elemen pertama. Program dibagi menjadi tiga file, yaitu circular.h untuk mendefinisikan struktur data dan fungsi, circular.cpp untuk menjalankan proses seperti menambahkan data di awal, akhir, atau setelah elemen tertentu, menghapus data, mencari mahasiswa berdasarkan NIM, serta menampilkan seluruh data. Sementara itu, main.cpp digunakan untuk menguji fungsi-fungsi tersebut dengan memasukkan beberapa data mahasiswa, seperti Danu, Fahmi, Bobi, Ali, Gita, Cindi, Eli, dan Hilmi. Melalui program ini, kita dapat memahami cara kerja Circular Single Linked List dalam mengelola data secara dinamis dan melingkar.
 
