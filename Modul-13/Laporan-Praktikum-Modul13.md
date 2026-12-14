@@ -1,4 +1,4 @@
-# <h1 align="center">Laporan Praktikum Modul 10 -  MULTI LINKED LIST </h1>
+# <h1 align="center">Laporan Praktikum Modul 13 -  MULTI LINKED LIST </h1>
 <p align="center">Andhista Novian Firzatullah - 109082500092</p>
 
 ## Dasar Teori
